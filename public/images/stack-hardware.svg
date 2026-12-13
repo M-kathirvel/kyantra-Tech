@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#161719"/><stop offset="1" stop-color="#08090a"/></linearGradient>
+    <linearGradient id="board" x2="1" y2="1"><stop stop-color="#254137"/><stop offset="1" stop-color="#101e1a"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#90b5a2" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect width="720" height="440" fill="url(#bg)"/><rect width="720" height="440" fill="url(#grid)"/>
+  <g fill="none" stroke="#789b88" stroke-width="2" opacity=".8"><path d="M25 121h160v50h87m-272 62h113v-42h77m-125 145h174v-53h72m398-186H574v62h-90m202 63H555v44h-70m191 98H570v-43h-87"/></g>
+  <g fill="#e94a4b" opacity=".85"><circle cx="185" cy="121" r="4"/><circle cx="555" cy="295" r="4"/><circle cx="142" cy="233" r="4"/><circle cx="574" cy="107" r="4"/><circle cx="288" cy="328" r="4"/></g>
+  <g transform="translate(222 93) rotate(-8 140 126)">
+    <rect x="7" y="12" width="284" height="256" rx="18" fill="#050706" opacity=".55"/>
+    <rect width="284" height="256" rx="16" fill="url(#board)" stroke="#82a291" stroke-opacity=".62"/>
+    <rect x="82" y="62" width="120" height="116" rx="8" fill="#17191a" stroke="#d24443" stroke-width="2"/>
+    <path d="M97 77h90v86H97z" fill="#101214" stroke="#556a60"/><path d="M115 95h55v50h-55z" fill="#23282a"/>
+    <g fill="#c6aa75"><rect x="92" y="47" width="8" height="16" rx="2"/><rect x="108" y="47" width="8" height="16" rx="2"/><rect x="124" y="47" width="8" height="16" rx="2"/><rect x="140" y="47" width="8" height="16" rx="2"/><rect x="156" y="47" width="8" height="16" rx="2"/><rect x="172" y="47" width="8" height="16" rx="2"/><rect x="92" y="177" width="8" height="16" rx="2"/><rect x="108" y="177" width="8" height="16" rx="2"/><rect x="124" y="177" width="8" height="16" rx="2"/><rect x="140" y="177" width="8" height="16" rx="2"/><rect x="156" y="177" width="8" height="16" rx="2"/><rect x="172" y="177" width="8" height="16" rx="2"/></g>
+    <rect x="28" y="48" width="32" height="42" rx="4" fill="#111617" stroke="#657f70"/><rect x="225" y="62" width="30" height="48" rx="4" fill="#111617" stroke="#657f70"/>
+    <rect x="38" y="153" width="46" height="25" rx="4" fill="#151a19" stroke="#657f70"/><circle cx="240" cy="173" r="20" fill="#252a29" stroke="#c73d3e"/><circle cx="240" cy="173" r="7" fill="#dd4745"/>
+    <path d="M28 211h68m90 0h62M28 222h42m123 0h55" stroke="#98b9a2" stroke-opacity=".35" stroke-width="2"/>
+    <g fill="#a8b7ad"><circle cx="20" cy="21" r="4"/><circle cx="264" cy="21" r="4"/><circle cx="20" cy="235" r="4"/><circle cx="264" cy="235" r="4"/></g>
+  </g>
+  <text x="34" y="402" fill="#d9e2dd" font-family="monospace" font-size="12" letter-spacing="3">EMBEDDED / CIRCUIT / SYSTEMS</text>
+</svg>

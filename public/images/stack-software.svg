@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#181719"/><stop offset="1" stop-color="#08090a"/></linearGradient>
+    <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#202023"/><stop offset="1" stop-color="#111114"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b3a5ab" stroke-opacity=".07"/></pattern>
+  </defs>
+  <rect width="720" height="440" fill="url(#bg)"/><rect width="720" height="440" fill="url(#grid)"/>
+  <g transform="translate(83 69)">
+    <rect width="554" height="299" rx="14" fill="#08090b" stroke="#434047" stroke-width="2"/>
+    <path d="M0 43h554" stroke="#3b3940"/><circle cx="22" cy="22" r="5" fill="#ef4444"/><circle cx="42" cy="22" r="5" fill="#55515a"/><circle cx="62" cy="22" r="5" fill="#55515a"/>
+    <rect x="1" y="44" width="171" height="254" fill="#121216"/><text x="18" y="74" fill="#85818c" font-family="monospace" font-size="10">EXPLORER</text>
+    <g fill="#c4c0c6" font-family="monospace" font-size="10"><text x="18" y="103">⌄ src</text><text x="32" y="125" fill="#ef7370">◈ dashboard.tsx</text><text x="32" y="148">◈ analytics.ts</text><text x="18" y="183">⌄ components</text><text x="32" y="205">◈ MetricCard.tsx</text><text x="32" y="227">◈ LiveChart.tsx</text><text x="18" y="260">◈ package.json</text></g>
+    <g font-family="monospace" font-size="11"><text x="197" y="78" fill="#7b7680">01</text><text x="225" y="78" fill="#e59cbb">const</text><text x="263" y="78" fill="#d8d3da"> telemetry = useLiveData();</text><text x="197" y="104" fill="#7b7680">02</text><text x="225" y="104" fill="#e59cbb">return</text><text x="267" y="104" fill="#d8d3da"> (</text><text x="197" y="130" fill="#7b7680">03</text><text x="225" y="130" fill="#c4a4e8">&lt;Dashboard</text><text x="299" y="130" fill="#e6c27a"> live</text><text x="329" y="130" fill="#d8d3da">=&#123;true&#125;</text><text x="197" y="156" fill="#7b7680">04</text><text x="225" y="156" fill="#c4a4e8">  &lt;MetricCard</text><text x="306" y="156" fill="#e6c27a"> value</text><text x="345" y="156" fill="#d8d3da">=&#123;telemetry&#125; /&gt;</text><text x="197" y="182" fill="#7b7680">05</text><text x="225" y="182" fill="#c4a4e8">  &lt;LiveChart</text><text x="302" y="182" fill="#e6c27a"> data</text><text x="332" y="182" fill="#d8d3da">=&#123;series&#125; /&gt;</text><text x="197" y="208" fill="#7b7680">06</text><text x="225" y="208" fill="#c4a4e8">/&gt;</text></g>
+    <rect x="190" y="228" width="340" height="53" rx="6" fill="url(#panel)" stroke="#333139"/>
+    <text x="204" y="246" fill="#89858e" font-family="monospace" font-size="9">LIVE TELEMETRY / LAST 60 SECONDS</text>
+    <path d="M204 268h27l12-10 15 7 12-15 17 10 16-8 12 9 18-17 16 11 15-6 15 14 16-6 16 3 19-16 18 12 16-8 16 10 18-9 12 7" fill="none" stroke="#ef4444" stroke-width="2"/>
+    <circle cx="511" cy="239" r="3" fill="#ef4444"/><text x="518" y="242" fill="#d9d4db" font-family="monospace" font-size="8">LIVE</text>
+  </g>
+  <text x="34" y="402" fill="#ddd9df" font-family="monospace" font-size="12" letter-spacing="3">SOFTWARE / PRODUCT / DATA</text>
+</svg>
